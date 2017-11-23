@@ -8,7 +8,7 @@
  * [Multi-language Support](Multi-language-Support)
  * Overview
    * [FAQ](FAQ)
-   * [Arhitecture](Architecture)
+   * [Architecture](Architecture)
    * [Threat Model](Threat-Model)
  * Javadoc
    * [strongbox-sdk](https://schibsted.github.io/strongbox/javadoc/sdk)

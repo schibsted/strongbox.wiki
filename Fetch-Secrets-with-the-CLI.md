@@ -1,4 +1,4 @@
-All examples assume we have a Secret Group called `team.project` with a Secret `MySecret`.
+All examples assume we have a Secrets Group called `team.project` with a Secret `MySecret`.
 
 # Basic Usage
 
@@ -32,7 +32,7 @@ Depending on the command you will either get a JSON blob or a JSON array. This o
 Binary encoded secrets will be represented as Base64 encoded strings.
 
 ### `csv`
-This is intended as an alternative to `json` for those who find `csv` to be more convenient. The specific fields to output must be specified with `--output-field-names`, e.g. `--output-field-names secretIdentifier.name,secretValue.secretValue`. The field names follow the code structure in the Java SDK. If you misspell a field name, the error message will tell you which fields are allowed in that context. 
+This is intended as an alternative to `json` for those who find `csv` to be more convenient. The specific fields to output must be specified with `--output-field-names`, e.g. `--output-field-names secretIdentifier.name,secretValue.secretValue`. The field names follow the code structure in the Java SDK. If you misspell a field name, the error message will tell you which fields are allowed in that context.
 
 Binary encoded secrets will be represented as Base64 encoded strings.
 
@@ -70,14 +70,14 @@ $ strongbox --output json secret get-latest-active --group team.project --name M
 ```
 
 ### Latest Active, Raw output
-The `raw` can output exactly one field of one secret value without any extra characters like newline. This is useful to assigning to variables, piping, etc. The field name follows the same structure as the JSON output, with `.` between each level. From the previous example we have a nested secretValue inside a secretValue, hence `secretValue.secretValue` is the id for the field.
+The `raw` can output exactly one field of one secret value without any extra characters like newline. This is useful for assigning to variables, piping, etc. The field name follows the same structure as the JSON output, with `.` between each level. In the previous example we have a nested secretValue inside a secretValue, hence `secretValue.secretValue` is the id for the field.
 ```
 $ strongbox --output raw --output-field-names secretValue.secretValue secret get-latest-active --group team.project --name MySecret
 132325
 ```
 
 ### All Latest Active, split into files
-This is a convenience command to dump all the latests active secrets into individual files. This is similar to the `raw` output above, but instead of fetching a single Secret, `--all` specify that we want the latest active version of all Secrets in the Secrets Group. The idea of `raw` output is to be able to store each field individually. Here we achieve that by specifying `--split-output-into-files <path>` with a path to store each Secret as a separate file. 
+This is a convenience command to dump all the latest active Secrets into individual files. This is similar to the `raw` output above, but instead of fetching a single Secret, `--all` specifies that we want the latest active version of all Secrets in the Secrets Group. The idea of `raw` output is to be able to store each field individually. Here we achieve that by specifying `--split-output-into-files <path>` with a path to store each Secret as a separate file.
 ```
 $ strongbox --output raw --output-field-names secretValue.secretValue --split-output-into-files myPath secret get-latest-active --all --group team.project
 ```

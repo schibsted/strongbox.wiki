@@ -1,7 +1,7 @@
 ## Create
 
 ### Prerequisite: AWS IAM permissions
-To be able to run `group create`, the user executing the command must have access to various KMS, DynamoDB and IAM functionality. The idea is to create the secrets group using admin credentials and then [attach users or roles to the Secret Group](Manage-Secrets-Groups#provide-access). Alternatively you need to grant the necessary permission to a user.
+To be able to run `group create`, the user executing the command must have access to various KMS, DynamoDB and IAM functionality. The idea is to create the Secrets Group using admin credentials and then [attach users or roles to the Secret Group](Manage-Secrets-Groups#provide-access). Alternatively you need to grant the necessary permission to a user.
 
 ### Create a Secrets Group
 

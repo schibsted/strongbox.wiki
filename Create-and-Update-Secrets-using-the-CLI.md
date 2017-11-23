@@ -1,5 +1,5 @@
 ## Prerequisite: Secrets Group
-Secrets are logically grouped into Secret Groups. If you don't already have a Secrets Group, you will need to create one (this will allocate the necessary AWS resources):
+Secrets are logically grouped into Secrets Groups. If you don't already have a Secrets Group, you will need to create one (this will allocate the necessary AWS resources):
 
 *Please note that you need [certain permissions](Manage-Secrets-Groups#prerequisite-aws-iam-permissions) to run this command*
 ```

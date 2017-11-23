@@ -196,11 +196,11 @@ sudo apt-get update
 sudo apt-get install strongbox-cli
 ```
 
-Note: 
-On Ubuntu Trusty, the installation might fail with the following message: 
+Note:
+On Ubuntu Trusty, the installation might fail with the following message:
 ```
 Reading package lists... Done
-Building dependency tree       
+Building dependency tree
 Reading state information... Done
 Some packages could not be installed. This may mean that you have
 requested an impossible situation or if you are using the unstable
