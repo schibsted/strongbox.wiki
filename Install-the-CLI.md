@@ -1,54 +1,11 @@
 - [Quick Installation](Install-the-CLI#quick-installation)
-  - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora)
-  - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian)
-  - [macOS](Install-the-CLI#macos)
 - [Manual Installation](Install-the-CLI#manual-installation)
   - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora---manual)
   - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian---manual)
   - [macOS](Install-the-CLI#macos---manual)
 
 # Quick installation
-
-## RPM Linux distributions (CentOS/Amazon Linux/Redhat/Fedora)
-
-1. Install **strongbox-release** package, which will add Strongbox repository configuration files and GPG keys:
-```
-yum install https://github.com/schibsted/strongbox/raw/repos/strongbox-release-1-1.noarch.rpm
-```
-
-2. Install **strongbox-cli**:
-```
-yum install strongbox-cli
-```
-
-## DEB Linux distributions (Ubuntu/Debian)
-
-1. Download and install **strongbox-release** package, which ships Strongbox repository configuration files and GPG keys:
-```
-wget -O /tmp/strongbox-release_1-1_all.deb https://github.com/schibsted/strongbox/raw/repos/strongbox-release_1-1_all.deb && dpkg -i /tmp/strongbox-release_1-1_all.deb
-```
-
-2. Install **strongbox-cli**:
-```
-apt-get update && apt-get install strongbox-cli
-```
-
-## macOS
-
-Installation via Homebrew.
-
-*Prerequisite:* [Java/JavaFX](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-
-1. Add the Strongbox tap:
-```
-brew tap schibsted/homebrew-strongbox https://github.com/schibsted/homebrew-strongbox.git
-```
-
-2. Install **strongbox**:
-```
-brew install strongbox
-```
-
+Go here: [Quick installation](https://schibsted.github.io/strongbox/#install)
 
 # Manual configuration
 
