@@ -12,7 +12,7 @@ source_profile = default
 role_arn = arn:aws:iam::12345678910:role/role-to-assume
 mfa_serial = arn:aws:iam::12345678910:mfa/user
 ```
-Strongbox is the called with the `--profile` flag as follows
+Strongbox is then called with the `--profile` flag as follows
 ```
 strongbox --profile my-mfa-protected-profile group list
 ```
