@@ -1,4 +1,4 @@
-# Install
+## Install
 
 1. Install Java: If you want to use the GUI, use [Corretto 8](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html) as the JDK. Otherwise [OpenJDK 8](https://adoptopenjdk.net/) or newer should work.
 
@@ -6,7 +6,7 @@
 
 3. Extract: `tar xf ~/Downloads/strongbox-cli-${VERSION}.tar.gz`
 
-# Public key
+## Public key
 
 Fingerprint `0x19744BE77E9660AC`:
 
