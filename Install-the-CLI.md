@@ -4,7 +4,7 @@
 
 2. Get the latest tarball from [releases](https://github.com/schibsted/strongbox/releases).
 
-3. Extract: `tar xf strongbox-cli-${VERSION}.tar.gz`
+3. Extract: `tar xf strongbox-cli.tar.gz`
 
 4. Run: `strongbox-cli/bin/strongbox`
 
