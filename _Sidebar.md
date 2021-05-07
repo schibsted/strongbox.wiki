@@ -13,3 +13,4 @@
  * Javadoc
    * [strongbox-sdk](https://schibsted.github.io/strongbox/javadoc/sdk)
    * [strongbox-archaius](https://schibsted.github.io/strongbox/javadoc/archaius)
+ * [Development](https://github.com/schibsted/strongbox/wiki/Development)
