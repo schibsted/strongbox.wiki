@@ -22,7 +22,7 @@ signing.password
 signing.secretKeyRingFile
 ```
 
-Build, sign and upload the artifacts to Sonatype
+Build, [sign](https://docs.gradle.org/current/userguide/signing_plugin.html) and [upload the artifacts to Sonatype](https://central.sonatype.org/publish/publish-gradle/)
 ```
 TRAVIS_TAG=0.4.0 ./gradlew uploadArchives
 ```
